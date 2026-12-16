@@ -1,2 +1,2 @@
 # Roll-the-Die
-Work in progress game
+A simple work in progress game
